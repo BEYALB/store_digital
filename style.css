@@ -23,7 +23,7 @@ img{
 .header{
     background-color: #12121c;
     display: flex;
-    border: 3px solid red;
+
     align-items: center;
     min-height: 80vh;
     padding: 80px 0;
@@ -53,12 +53,12 @@ img{
 }
 
 .menu .navbar ul li a{
-    border: 3px solid red;
     font-size: 18px;
     padding: 20px;
     color: #fff;
     display: block; /*para que o padding funcione bem*/
     font-weight: 600;
+    text-align: center;
 }
 
 .menu .navbar ul li a:hover{
@@ -298,7 +298,7 @@ h2{
 
 @media(max-width:991px){
     .menu{
-        padding: 20px;
+        padding: 10px;
      
     }
     .menu label{
@@ -325,7 +325,7 @@ h2{
 
     #menu:checked ~ .navbar{
         display: initial;
-        padding: 80px 30px 50px 30px;
+        padding: 20px 30px 20px 30px;
     }
     .header-txt{
         padding: 0;
